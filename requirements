@@ -1,0 +1,7 @@
+numpy < 2 (avoids ABI crashes with system-compiled modules)
+pandas
+scikit-learn
+matplotlib
+shap
+lime
+coverage>=6.7.1 (to satisfy numba)
